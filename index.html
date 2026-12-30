@@ -51,7 +51,7 @@
 <ul class="news">
 <li><time datetime="2027-02">2027.02</time><span><span class="zh">東吳大學「<a href="courses/computational-intelligence.html">智慧運算</a>」開課，2 月 26 日第一次上課。</span><span class="en"><a href="courses/computational-intelligence.html">Computational Intelligence</a> starts at Soochow University, first class on 26 February.</span></span></li>
 <li><time datetime="2026-12">2026.12</time><span><span class="zh">量子運算商業成熟度評估的預印本公開於 <a href="https://arxiv.org/abs/2612.16533">arXiv</a>。</span><span class="en">Preprint on the commercial readiness of quantum computing is on <a href="https://arxiv.org/abs/2612.16533">arXiv</a>.</span></span></li>
-<li><time datetime="2026-11">2026.11</time><span><span class="zh">擔任執行長的共智科技，獲國科會創新創業激勵計畫（FITI）決選「創業潛力獎」。</span><span class="en">Conzen.AI, where I was CEO, received the Startup Potential Award in the final of the NSTC FITI programme.</span></span></li>
+<li><time datetime="2026-11">2026.11</time><span><span class="zh">擔任執行長的共智科技，獲國科會創新創業激勵計畫（FITI）決選「創業潛力獎」。</span><span class="en">Conzen.AI, led by Ming-Fong Sie as CEO, received the Startup Potential Award in the final of the NSTC FITI programme.</span></span></li>
 <li><time datetime="2026-11">2026.11</time><span><span class="zh">物聯網資料上鏈驗證成本研究的預印本公開於 <a href="https://arxiv.org/abs/2611.23764">arXiv</a>。</span><span class="en">Preprint on the cost of authenticating IoT data on Ethereum is on <a href="https://arxiv.org/abs/2611.23764">arXiv</a>.</span></span></li>
 </ul>
 </section>
@@ -59,20 +59,20 @@
 <h2><span class="zh">研究</span><span class="en">Research</span></h2>
 <div class="strand">
 <h3><span class="zh">人工智慧與虛擬資產反洗錢</span><span class="en">AI for anti-money laundering in virtual assets</span></h3>
-<p class="zh">混幣器常被用來洗錢，但比特幣資料量龐大，模型訓練成本很高。我從比特幣全節點取得約 3.45 億筆交易，把特徵選取寫成 QUBO 問題，再以模擬退火與量子退火求解。以模擬退火選出的特徵訓練隨機森林，時間減少 30.3%，辨識混幣器地址的 F1-score 仍有 91%。</p>
-<p class="en">Mixers are often used to launder money, but the size of the Bitcoin ledger makes models costly to train. Working from about 345 million transactions taken from a full node, I pose feature selection as a QUBO problem and solve it with simulated and quantum annealing. With the features chosen by simulated annealing, random forest training time falls by 30.3%, and the F1-score for detecting mixer addresses stays at 91%.</p>
+<p class="zh">混幣器常被用來洗錢，但比特幣資料量龐大，模型訓練成本很高。本研究從比特幣全節點取得約 3.45 億筆交易，將特徵選取寫成 QUBO 問題，再以模擬退火與量子退火求解。以模擬退火選出的特徵訓練隨機森林，時間減少 30.3%，辨識混幣器地址的 F1-score 仍有 91%。</p>
+<p class="en">Mixers are often used to launder money, but the size of the Bitcoin ledger makes models costly to train. This work takes about 345 million transactions from a full node, formulates feature selection as a QUBO problem, and solves it with simulated and quantum annealing. With the features chosen by simulated annealing, random forest training time falls by 30.3%, and the F1-score for detecting mixer addresses stays at 91%.</p>
 <p class="meta"><a href="publications.html#qmi2025">Quantum Machine Intelligence 2025</a></p>
 </div>
 <div class="strand">
 <h3><span class="zh">區塊鏈與物聯網安全</span><span class="en">Blockchain and IoT security</span></h3>
-<p class="zh">物聯網裝置產生的資料要能在鏈上驗證，成本又必須負擔得起。我研究多層區塊鏈的聚合驗證，並量測不同簽章方法在以太坊上的成本。我也分析 Bybit 交易所遭駭事件，對國內交易所提出零信任的防護建議。</p>
-<p class="en">Data from IoT devices should be verifiable on chain at a price people can afford. I study aggregate verification across multi-layer blockchains and measure what different signature schemes cost on Ethereum. I have also analysed the Bybit hack and drawn zero trust recommendations for exchanges in Taiwan.</p>
+<p class="zh">研究多層區塊鏈的聚合驗證，使物聯網資料能以合理成本在鏈上驗證，並量測不同簽章方法在以太坊上的成本。另分析 Bybit 交易所遭駭事件，對國內交易所提出零信任防護建議。</p>
+<p class="en">Research on aggregate verification across multi-layer blockchains, so that IoT data can be verified on chain at a reasonable cost, with measurements of what different signature schemes cost on Ethereum. Related work analyses the Bybit hack and gives zero trust recommendations for exchanges in Taiwan.</p>
 <p class="meta"><a href="publications.html#astesj2022">ASTESJ 2022</a> <a href="publications.html#brains2021a">IEEE BRAINS 2021</a> <a href="publications.html#icbc2021">IEEE ICBC 2021</a> <a href="publications.html#cisc2025">CISC 2025</a> <a href="publications.html#iotcost2026">arXiv 2026</a></p>
 </div>
 <div class="strand">
 <h3><span class="zh">量子計算與後量子密碼</span><span class="en">Quantum computing and post-quantum cryptography</span></h3>
-<p class="zh">我從技術與產業兩端看量子計算：探討它在量化金融的應用前景、評估量子運算公司的商業成熟度，並研究如何以後量子簽章在以太坊上驗證物聯網資料。</p>
-<p class="en">I look at quantum computing from both the technical and the industry side: its prospects in quantitative finance, how commercially ready quantum companies are, and how post-quantum signatures can authenticate IoT data on Ethereum.</p>
+<p class="zh">從技術與產業兩方面研究量子計算：探討量子計算在量化金融的應用前景，評估量子運算公司的商業成熟度，並研究如何以後量子簽章在以太坊上驗證物聯網資料。</p>
+<p class="en">Research on quantum computing from both the technical and the industry side: its prospects in quantitative finance, how commercially ready quantum companies are, and how post-quantum signatures can authenticate IoT data on Ethereum.</p>
 <p class="meta"><a href="publications.html#nano2023">IEEE Nanotechnology Magazine 2023</a> <a href="publications.html#realrevenue2026">arXiv 2026</a></p>
 </div>
 <p class="zh"><b>進行中：</b>以全同態加密與私有集合交集偵測跨行重複融資；以量子啟發式方法優化投資組合。</p>
@@ -118,7 +118,7 @@
 <tr><td><span class="zh">114-2</span><span class="en">Spring 2026</span></td><td><a href="teaching.html#ai-quantum"><span class="zh">人工智慧與量子計算應用</span><span class="en">AI and Quantum Computing Applications</span></a></td><td><span class="zh">中原大學</span><span class="en">Chung Yuan Christian University</span></td></tr>
 </tbody></table></div>
 <p class="zh">課程重視實作，常以真實的資安事件、鏈上資料與開源專案作為教材。</p>
-<p class="en">My courses are hands-on and draw on real security incidents, on-chain data and open-source projects.</p>
+<p class="en">Courses are hands-on and draw on real security incidents, on-chain data and open-source projects.</p>
 </section>
 <section id="experience">
 <h2><span class="zh">經歷</span><span class="en">Experience</span></h2>
