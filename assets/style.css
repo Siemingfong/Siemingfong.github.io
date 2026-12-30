@@ -33,11 +33,7 @@ h3{font-size:1.1rem;line-height:1.5;margin:0 0 6px}
 .lead{font-size:1.25rem;line-height:1.65;max-width:30em;margin-bottom:20px}
 .roles{padding:0;list-style:none;margin:0 0 18px;color:var(--muted);font-size:16px}.roles li{margin-bottom:4px}
 .contact{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0}
-.portrait img{display:none}
-.has-photo img{display:block;width:220px;height:275px;object-fit:cover;border-radius:4px}.has-photo .sorts{display:none}
-/* the name set in movable type */
-.sorts{display:flex;flex-direction:column;gap:5px}
-.sorts i{display:grid;place-items:center;width:104px;height:104px;font:normal 68px/1 "Songti TC","Noto Serif CJK TC","Noto Serif TC","Source Han Serif TC",PMingLiU,serif;color:var(--accent);background:var(--face);border:1px solid var(--edge);border-radius:3px;box-shadow:inset 0 0 0 5px var(--tint),4px 4px 0 var(--edge)}
+.portrait{display:block;width:220px;height:275px;object-fit:cover;border-radius:4px}
 
 /* lists */
 .news,.rows,.pubs{list-style:none;padding:0;margin:0}
@@ -71,8 +67,7 @@ body{font-size:16px}h1{font-size:2.1rem}.lead{font-size:1.15rem}
 header{position:static}html{scroll-padding-top:16px}
 section{display:block;padding:32px 0}section>h2{margin-bottom:16px;font-size:1.3rem}
 .hero{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:28px;padding:32px 0}
-.sorts{flex-direction:row}.sorts i{width:72px;height:72px;font-size:46px}
-.has-photo img{width:150px;height:188px}
+.portrait{width:150px;height:188px}
 .rows li{grid-template-columns:1fr}.pubs li{grid-template-columns:48px minmax(0,1fr);column-gap:12px}
 footer{margin:0 24px}.topics{columns:1}dl div{grid-template-columns:90px 1fr}
 }
